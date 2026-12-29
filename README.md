@@ -44,7 +44,9 @@ pip install "flet==0.28.3" "flet-cli==0.28.3"
 flet build apk --build-number "$(python tools/app_version.py --build)" --build-version "$(python tools/app_version.py --version)"
 ```
 
-أو عبر GitHub Actions (workflow: Build Android APK) وتحميل الـ APK من Artifacts.
+يتم بناء APK الموقّع ونشره تلقائياً من مستودع الإصدارات العام:
+`https://github.com/bukamal/shahin-android-release`
+وتجد أحدث ملف APK في قسم Releases هناك.
 
 ## ملاحظات أمان
 
