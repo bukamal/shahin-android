@@ -25,7 +25,8 @@
 ## التشغيل محلياً
 
 ```bash
-pip install "flet==0.28.3" httpx pytest ruff
+pip install "flet==0.28.3" "flet-geolocator==0.1.0" httpx pytest ruff
+pip install -e extensions/flet_shahin_update
 pip install -e .
 flet run src/main.py
 ```
@@ -40,7 +41,9 @@ python tools/apk_release_preflight.py
 ## بناء APK
 
 ```bash
-pip install "flet==0.28.3" "flet-cli==0.28.3"
+pip install "flet==0.28.3" "flet-cli==0.28.3" "flet-geolocator==0.1.0"
+pip install -e extensions/flet_shahin_update
+pip install -e .
 flet build apk --build-number "$(python tools/app_version.py --build)" --build-version "$(python tools/app_version.py --version)"
 ```
 
